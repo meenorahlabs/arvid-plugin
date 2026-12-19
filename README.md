@@ -1,8 +1,8 @@
 # Arvid for Claude
 
-This plugin lets Claude search and read the meetings Arvid has recorded on your Mac. It only reads, on your own
-computer, and needs Arvid in Applications. Claude sends what it reads to Anthropic, as with any file you show it;
-Arvid itself sends nothing.
+This plugin lets Claude search and read the meetings Arvid has recorded on your Mac, and save short notes in them when
+you ask. It works only on your own computer and needs Arvid in Applications. Claude sends what it reads to Anthropic,
+as with any file you show it; Arvid itself sends nothing.
 
 ## The Claude app (Cowork)
 
@@ -22,3 +22,10 @@ itself: download it again for a new version.
 On Windows, use Claude Code: in Arvid's Settings, press «Copy for Claude Code» and run the line it copies.
 
 The same steps: arvid.help/plugin.
+
+## After updating Arvid
+
+Quit Claude completely (⌘Q on a Mac, or quit it from Claude's icon in the system tray on Windows) and open it
+again, so it starts Arvid's tools from the new version. A new chat alone is not enough.
+
+In Claude Code, end the session and start `claude` again.
